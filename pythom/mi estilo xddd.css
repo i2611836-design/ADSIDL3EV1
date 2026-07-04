@@ -1,0 +1,87 @@
+html{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg,#f3f1ef,#ffd180);
+}
+body{
+        max-width: 1200px;
+        margin: 30px auto;
+        padding: 30px;
+        background: white;
+        border-radius: 20px;
+        border:none;
+        box-shadow: 0 15px 40px black;
+        animation: aparecer 1s ease-in-out;
+}
+h1{
+    font-size: 70px;
+    text-align: center;
+    color: rgb(228,77,38);
+    text-shadow: 3px 3px 10px rgb(129, 10, 10);
+    transition: 0.3s ease;
+}
+h2{
+    font-size: 35px;
+    color: rgb(228,77,38);
+    border-left: 3px solid rgb(228,77,38);
+    padding-left: 10px;
+}
+p,li{
+    font-size: 21px;
+    line-height: 1.5;
+    text-align: justify;
+    color:#444
+}
+img{
+    display: block;
+    margin: 20px auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgb(173,142,172);
+    transition: 0.5s ease;
+    transition: 1.5s ease;
+    animation: xde 1s ease-in-out   ;
+    
+}
+iframe{
+    display: block;
+    margin: 20px auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgb(172);
+}
+a{
+    color:rgb(240,138,113);
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+h1:hover{
+    transform: scale(1.05);
+}
+img:hover{
+    transform: scale(1.03) rotate(10deg);
+    
+}
+    a:hover{
+    color: rgb(251,197,184);
+    text-decoration: underline;
+}
+@keyframes aparecer {
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+
+    }
+    to{
+        opacity: 1;
+        transition: translateY(0);
+    }
+}
+@keyframes xde {
+    from{
+        opacity: 0;
+        transform: translateX(300px);
+
+    }
+    to{
+        opacity: 1;
+        transition: translateX(0);
+    }
